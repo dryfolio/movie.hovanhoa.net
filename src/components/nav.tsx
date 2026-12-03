@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState } from 'react'
 import {
     RiBookOpenLine,
-    RiBookShelfLine,
     RiFilmLine,
     RiGithubFill,
     RiHome5Line,
@@ -19,7 +18,6 @@ import {
 import {
     BASE_URL,
     BLOG_URL,
-    BOOK_URL,
     GALLERY_URL,
     GITHUB,
     INFO_URL,
@@ -107,13 +105,6 @@ const COLUMNS: Column[] = [
                 icon: RiLinksLine,
                 external: true,
             },
-            {
-                label: 'book',
-                desc: 'reading list',
-                href: BOOK_URL,
-                icon: RiBookShelfLine,
-                external: true,
-            },
         ],
     },
     {
@@ -158,7 +149,6 @@ const QUICK_LINKS = [
     { label: 'insight', href: INSIGHT_URL, tier: '' },
     { label: 'gallery', href: GALLERY_URL, tier: 'hidden lg:inline-flex' },
     { label: 'music', href: MUSIC_URL, tier: 'hidden lg:inline-flex' },
-    { label: 'book', href: BOOK_URL, tier: 'hidden xl:inline-flex' },
     { label: 'movie', href: MOVIE_URL, tier: 'hidden xl:inline-flex' },
     { label: 'status', href: STATUS_URL, tier: 'hidden xl:inline-flex' },
 ]

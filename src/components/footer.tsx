@@ -15,7 +15,6 @@ const SECTIONS: FooterSection[] = [
             { label: 'gallery', href: 'https://gallery.hovanhoa.net' },
             { label: 'music', href: 'https://music.hovanhoa.net' },
             { label: 'status', href: 'https://status.hovanhoa.net' },
-            { label: 'book', href: 'https://book.hovanhoa.net' },
             { label: 'movie', href: 'https://movie.hovanhoa.net' },
         ],
     },
