@@ -1,6 +1,6 @@
 # movie.hovanhoa.net
 
-A watch log for the film franchises I follow — every entry in release order, ticked off one at a time. Part of the `*.hovanhoa.net` family (same design system as [hovanhoa.net](https://hovanhoa.net) and [book.hovanhoa.net](https://book.hovanhoa.net)).
+A watch log for the film franchises I follow — every entry in release order, ticked off one at a time. Part of the `*.hovanhoa.net` family (same design system as [hovanhoa.net](https://hovanhoa.net)).
 
 ## Development
 
