@@ -1,5 +1,7 @@
 # movie.hovanhoa.net
 
+> **Retired (December 2026).** This watch log now lives in **atlas**, my private personal dashboard. This repository is archived and no longer deployed or updated.
+
 A watch log for the film franchises I follow — every entry in release order, ticked off one at a time. Part of the `*.hovanhoa.net` family (same design system as [hovanhoa.net](https://hovanhoa.net)).
 
 ## Development
